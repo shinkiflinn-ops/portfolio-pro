@@ -37,7 +37,7 @@
     @keyframes preloaderSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes clockLoaderWait { 0% { transform: scaleX(0.05); } 60% { transform: scaleX(0.75); } 100% { transform: scaleX(0.92); } }
   </style>
-  <link rel="stylesheet" href="styles.css?v=20261120f" />
+  <link rel="stylesheet" href="styles.css?v=20261129" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js" async></script>
@@ -191,7 +191,7 @@
         <div class="section-head-line">
           <h2>Projets et jumeaux numériques</h2>
           <div class="filter-bar" role="group" aria-label="Filtrer les réalisations">
-            <button type="button" class="filter-btn active" data-filter="all">Tous (6)</button>
+            <button type="button" class="filter-btn active" data-filter="all">Tous (7)</button>
             <button type="button" class="filter-btn" data-filter="iot">Électronique et IoT</button>
             <button type="button" class="filter-btn" data-filter="gamedev">Jeux et Godot</button>
             <button type="button" class="filter-btn" data-filter="3d">Modélisation 3D</button>
@@ -199,6 +199,46 @@
         </div>
 
         <div class="projects-stack">
+          <!-- PROJET DE SOUTENANCE : SIMIDRIVE BÉNIN V2.0 PRO -->
+          <article class="project-card" data-categories="iot gamedev">
+            <div class="project-top-strip">
+              <div class="project-head-group">
+                <h3>SimiDrive Bénin v2.0 Pro (Projet de soutenance)</h3>
+                <ul class="project-brief">
+                  <li><strong>Problème :</strong> Offrir aux apprenants béninois un simulateur de conduite physique complet à bas coût, avec accompagnement vocal dans les langues locales.</li>
+                  <li><strong>Solution :</strong> Poste physique boîte manuelle sous ESP32 (volant à retour haptique MOSFET, 3 pédales, levier en H) relié en Wi-Fi UDP 60 Hz à un simulateur Godot 4 et un moniteur IA bilingue Français et Fon (MMS-TTS).</li>
+                  <li><strong>Rôle :</strong> Conception mécanique, électronique embarquée, firmware ESP32, simulation 3D Godot 4 et intégration IA.</li>
+                </ul>
+              </div>
+              <dl class="project-specs num">
+                <div><dt>Matériel</dt><dd>ESP32, MOSFET, ADC1</dd></div>
+                <div><dt>Simulation</dt><dd>Godot 4 (UDP 60 Hz)</dd></div>
+                <div><dt>IA vocale</dt><dd>Français &amp; Fon</dd></div>
+              </dl>
+            </div>
+
+            <div class="project-sim">
+              <div class="sim-header">
+                <span class="sim-status num">Statut : En cours · Soutenance Licence GEI (INSTI)</span>
+                <span class="sim-status num">ESP32 ↔ Godot 4 ↔ IA Fon</span>
+              </div>
+              <div class="wip-showcase">
+                <span class="wip-badge num">En cours de réalisation</span>
+                <p class="wip-title">Vitrine en préparation — Prototype physique &amp; simulateur 3D</p>
+                <p class="wip-sub">
+                  Poste de conduite manuel (volant ±135°, pédalier 3:1, boîte en H) couplé au simulateur auto-école sous Godot 4 et au moniteur vocal bilingue Français et Fon.
+                </p>
+                <div class="wip-pillars num">
+                  <span>Poste physique ESP32</span>
+                  <span>Retour haptique PWM</span>
+                  <span>Wi-Fi UDP 60 Hz</span>
+                  <span>Code de la route &amp; 5 ateliers</span>
+                  <span>IA vocale MMS-TTS Fon</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
           <!-- PROJET 1 : ROBOT VOITURE GPS + TÉLÉCOMMANDE GODOT -->
           <article class="project-card" data-categories="iot gamedev">
             <div class="project-top-strip">
