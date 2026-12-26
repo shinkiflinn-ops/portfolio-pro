@@ -37,7 +37,7 @@
     @keyframes preloaderSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes clockLoaderWait { 0% { transform: scaleX(0.05); } 60% { transform: scaleX(0.75); } 100% { transform: scaleX(0.92); } }
   </style>
-  <link rel="stylesheet" href="styles.css?v=20261129" />
+  <link rel="stylesheet" href="styles.css?v=20261225" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js" async></script>
@@ -191,7 +191,7 @@
         <div class="section-head-line">
           <h2>Projets et jumeaux numériques</h2>
           <div class="filter-bar" role="group" aria-label="Filtrer les réalisations">
-            <button type="button" class="filter-btn active" data-filter="all">Tous (7)</button>
+            <button type="button" class="filter-btn active" data-filter="all">Tous (8)</button>
             <button type="button" class="filter-btn" data-filter="iot">Électronique et IoT</button>
             <button type="button" class="filter-btn" data-filter="gamedev">Jeux et Godot</button>
             <button type="button" class="filter-btn" data-filter="3d">Modélisation 3D</button>
@@ -234,6 +234,73 @@
                   <span>Wi-Fi UDP 60 Hz</span>
                   <span>Code de la route &amp; 5 ateliers</span>
                   <span>IA vocale MMS-TTS Fon</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJET : ORIGINES — MISSION 001 : TERRE-AIR -->
+          <article class="project-card" data-categories="iot 3d">
+            <div class="project-top-strip">
+              <div class="project-head-group">
+                <h3>ORIGINES — Mission 001 : Terre-Air</h3>
+                <ul class="project-brief">
+                  <li><strong>Problème :</strong> Faire coopérer un rover au sol et un drone éclaireur pour détecter un passage bloqué et replanifier la trajectoire dans un bâtiment.</li>
+                  <li><strong>Solution :</strong> Modèles URDF/3D du rover et du drone, simulation sous Gazebo et RViz, LiDAR simulé, évitement d’obstacle réactif et mission autonome Terre-Air sous ROS 2.</li>
+                  <li><strong>Rôle :</strong> Modélisation 3D (rover et drone), animation de mission, export des maillages et intégration ROS 2 / Gazebo (RobotiqueStudio Labs).</li>
+                </ul>
+              </div>
+              <dl class="project-specs num">
+                <div><dt>Robotique</dt><dd>ROS 2, Gazebo, RViz</dd></div>
+                <div><dt>Capteurs</dt><dd>LiDAR &amp; URDF</dd></div>
+                <div><dt>3D &amp; Vidéo</dt><dd>Blender, Python</dd></div>
+              </dl>
+            </div>
+
+            <div class="project-sim">
+              <div class="sim-header">
+                <span class="sim-status num">MISSION 001 : TERRE-AIR · RobotiqueStudio Labs (RSL)</span>
+                <span class="sim-status num">Vidéo + 8 visuels (cliquer pour agrandir)</span>
+              </div>
+              <div class="origines-media-wrap">
+                <div class="origines-video-frame">
+                  <video controls playsinline preload="metadata" poster="assets/media/origines/troisquarts_rover.jpg" class="origines-video" aria-label="Vidéo de démonstration Origines Mission 001">
+                    <source src="assets/media/origines/mission_001.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div class="origines-gallery" aria-label="Galerie visuelle du projet Origines">
+                  <figure class="origines-art-card">
+                    <img src="assets/media/origines/troisquarts_rover.jpg" alt="Rover Origines — vue trois-quarts" loading="lazy" />
+                    <figcaption>Rover · Trois-quarts</figcaption>
+                  </figure>
+                  <figure class="origines-art-card">
+                    <img src="assets/media/origines/troisquarts_drone.jpg" alt="Drone éclaireur Origines — vue trois-quarts" loading="lazy" />
+                    <figcaption>Drone · Trois-quarts</figcaption>
+                  </figure>
+                  <figure class="origines-art-card">
+                    <img src="assets/media/origines/gazebo_rover.png" alt="Rover Origines en simulation dans Gazebo" loading="lazy" />
+                    <figcaption>Simulation Gazebo</figcaption>
+                  </figure>
+                  <figure class="origines-art-card">
+                    <img src="assets/media/origines/rviz_rover.png" alt="Visualisation RViz et LiDAR du rover Origines" loading="lazy" />
+                    <figcaption>RViz &amp; LiDAR</figcaption>
+                  </figure>
+                  <figure class="origines-art-card">
+                    <img src="assets/media/origines/face_rover.jpg" alt="Rover Origines — vue de face" loading="lazy" />
+                    <figcaption>Rover · Face</figcaption>
+                  </figure>
+                  <figure class="origines-art-card">
+                    <img src="assets/media/origines/profil_rover.jpg" alt="Rover Origines — vue de profil" loading="lazy" />
+                    <figcaption>Rover · Profil</figcaption>
+                  </figure>
+                  <figure class="origines-art-card">
+                    <img src="assets/media/origines/face_drone.jpg" alt="Drone Origines — vue de face" loading="lazy" />
+                    <figcaption>Drone · Face</figcaption>
+                  </figure>
+                  <figure class="origines-art-card">
+                    <img src="assets/media/origines/profil_drone.jpg" alt="Drone Origines — vue de profil" loading="lazy" />
+                    <figcaption>Drone · Profil</figcaption>
+                  </figure>
                 </div>
               </div>
             </div>
@@ -1200,6 +1267,6 @@
 
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261120d"></script>
+  <script src="app.js?v=20261225"></script>
 </body>
 </html>

@@ -4444,6 +4444,13 @@
       });
     });
 
+    const originesImgs = Array.from(document.querySelectorAll('.origines-art-card img'));
+    originesImgs.forEach((im, idx) => {
+      im.addEventListener('click', () => {
+        openLightbox(originesImgs, idx);
+      });
+    });
+
     const singleImgs = Array.from(document.querySelectorAll('.rover-real-photo, .snake-showcase-img'));
     singleImgs.forEach((im) => {
       im.addEventListener('click', () => openLightbox([im], 0));
