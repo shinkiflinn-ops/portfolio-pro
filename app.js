@@ -2875,6 +2875,8 @@
     });
 
     const configs = [
+      { key: 'rover', canvasId: 'viewerCanvas-rover', mvId: 'mv-rover', defaultPath: 'assets/models/origines-rover.glb' },
+      { key: 'drone', canvasId: 'viewerCanvas-drone', mvId: 'mv-drone', defaultPath: 'assets/models/origines-drone.glb' },
       { key: 'bougie', canvasId: 'viewerCanvas-bougie', mvId: 'mv-bougie', defaultPath: 'assets/models/bougie.glb' },
       { key: 'phare', canvasId: 'viewerCanvas-phare', mvId: 'mv-phare', defaultPath: 'assets/models/phare.glb' },
       { key: 'pokeball', canvasId: 'viewerCanvas-pokeball', mvId: 'mv-pokeball', defaultPath: 'assets/models/pokeball.glb' }

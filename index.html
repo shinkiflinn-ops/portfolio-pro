@@ -670,7 +670,39 @@
         </div>
 
         <div class="lab-rail" role="region" aria-label="Galerie horizontale des modèles 3D">
-          <!-- Modèle 1 : La Bougie -->
+          <!-- Modèle 1 : Rover Origines -->
+          <article class="lab-card">
+            <div class="lab-viewport lab-viewport--starry">
+              <canvas id="viewerCanvas-rover" width="640" height="340" aria-label="Aperçu 3D interactif du rover Origines"></canvas>
+              <model-viewer id="mv-rover" class="glb-viewer hidden" camera-controls auto-rotate environment-image="neutral" tone-mapping="aces" shadow-intensity="1.4" shadow-softness="0.6" exposure="1.2" alt="Modèle 3D Rover Origines"></model-viewer>
+              <span class="viewer-hint num" aria-hidden="true">↻ Glisser 360°</span>
+              <button type="button" class="viewer-fs-btn" aria-label="Afficher Rover Origines en plein écran" title="Plein écran">⛶</button>
+            </div>
+            <div class="lab-meta-bar">
+              <div class="lab-title-col">
+                <h3>Rover Origines (RSL)</h3>
+                <p>Modèle 3D (.glb) du rover autonome développé pour la mission Terre-Air sous ROS 2 et Gazebo.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modèle 2 : Drone Origines -->
+          <article class="lab-card">
+            <div class="lab-viewport lab-viewport--starry">
+              <canvas id="viewerCanvas-drone" width="640" height="340" aria-label="Aperçu 3D interactif du drone Origines"></canvas>
+              <model-viewer id="mv-drone" class="glb-viewer hidden" camera-controls auto-rotate environment-image="neutral" tone-mapping="aces" shadow-intensity="1.4" shadow-softness="0.6" exposure="1.2" alt="Modèle 3D Drone Origines"></model-viewer>
+              <span class="viewer-hint num" aria-hidden="true">↻ Glisser 360°</span>
+              <button type="button" class="viewer-fs-btn" aria-label="Afficher Drone Origines en plein écran" title="Plein écran">⛶</button>
+            </div>
+            <div class="lab-meta-bar">
+              <div class="lab-title-col">
+                <h3>Drone Origines (RSL)</h3>
+                <p>Modèle 3D (.glb) du drone éclaireur développé pour la mission Terre-Air sous ROS 2 et Gazebo.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modèle 3 : La Bougie -->
           <article class="lab-card">
             <div class="lab-viewport lab-viewport--candle">
               <canvas id="viewerCanvas-bougie" width="640" height="340" aria-label="Aperçu 3D interactif de La Dernière Bougie"></canvas>
@@ -707,7 +739,7 @@
             </div>
           </article>
 
-          <!-- Modèle 3 : Pokéballs -->
+          <!-- Modèle 5 : Pokéballs -->
           <article class="lab-card">
             <div class="lab-viewport lab-viewport--pokelab">
               <canvas id="viewerCanvas-pokeball" width="640" height="340" aria-label="Aperçu 3D interactif des Pokéballs"></canvas>
@@ -1267,6 +1299,6 @@
 
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261225"></script>
+  <script src="app.js?v=20261226"></script>
 </body>
 </html>
